@@ -1,0 +1,5 @@
+# WAV files
+*.wav
+
+# Claude rules and skills
+.claude/
